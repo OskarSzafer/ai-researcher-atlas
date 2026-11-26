@@ -1,0 +1,62 @@
+# Dual-mode (Light + Dark) theme for AI Researcher Atlas (Top Navigation, No Sidebar)
+[theme]
+showWidgetBorder = true
+baseRadius = "8px"
+buttonRadius = "8px"
+font = "'Inter':https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+headingFont = "'Inter':https://fonts.googleapis.com/css2?family=Inter:wght@600;700;800&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+baseFontSize = 14
+baseFontWeight = 400
+codeFontSize = "13px"
+linkUnderline = false
+paddingTop = "1.25rem"
+paddingBottom = "2.5rem"
+
+[theme.light]
+primaryColor = "#2563EB"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F8FAFC"
+codeBackgroundColor = "#F1F5F9"
+textColor = "#0F172A"
+linkColor = "#2563EB"
+borderColor = "#E2E8F0"
+codeTextColor = "#334155"
+greenColor = "#059669"
+redColor = "#DC2626"
+yellowColor = "#B45309"
+orangeColor = "#EA580C"
+blueColor = "#2563EB"
+violetColor = "#7C3AED"
+grayColor = "#64748B"
+dataframeBorderColor = "#E2E8F0"
+dataframeHeaderBackgroundColor = "#F8FAFC"
+dataframeHeaderTextColor = "#0F172A"
+chartCategoricalColors = ["#2563EB", "#059669", "#7C3AED", "#EA580C", "#0891B2", "#DC2626", "#64748B"]
+
+[theme.dark]
+primaryColor = "#3B82F6"
+backgroundColor = "#0B1120"
+secondaryBackgroundColor = "#162032"
+codeBackgroundColor = "#1E293B"
+textColor = "#F8FAFC"
+linkColor = "#60A5FA"
+borderColor = "#283548"
+codeTextColor = "#CBD5E1"
+greenColor = "#34D399"
+redColor = "#F87171"
+yellowColor = "#FBBF24"
+orangeColor = "#FB923C"
+blueColor = "#60A5FA"
+violetColor = "#A78BFA"
+grayColor = "#94A3B8"
+dataframeBorderColor = "#283548"
+dataframeHeaderBackgroundColor = "#162032"
+dataframeHeaderTextColor = "#F8FAFC"
+chartCategoricalColors = ["#60A5FA", "#34D399", "#A78BFA", "#FB923C", "#22D3EE", "#F87171", "#94A3B8"]
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false

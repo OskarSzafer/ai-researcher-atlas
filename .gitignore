@@ -1,0 +1,30 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# SQLite databases & journals (downloaded separately)
+*.db
+*.db-wal
+*.db-shm
+*.db.tmp
+*.sqlite
+*.sqlite3
+data/*.db*
+
+# Local secrets & environment files
+.env
+.env.*
+.var
+.streamlit/secrets.toml
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
